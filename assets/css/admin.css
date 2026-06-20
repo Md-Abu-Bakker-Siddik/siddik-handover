@@ -1,0 +1,24 @@
+.siddik-handover-wrap .sh-field-option {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.siddik-handover-wrap .sh-field-option--spaced {
+	margin-bottom: 8px;
+}
+
+.siddik-handover-wrap .sh-logo-preview {
+	margin-top: 10px;
+}
+
+.siddik-handover-wrap .sh-logo-preview img {
+	max-width: 200px;
+	height: auto;
+	border: 1px solid #c3c4c7;
+	padding: 4px;
+	background: #fff;
+}
+
+.siddik-handover-wrap .sh-upload-logo {
+	margin-left: 6px;
+}

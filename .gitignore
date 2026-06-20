@@ -1,0 +1,16 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Composer
+composer.lock

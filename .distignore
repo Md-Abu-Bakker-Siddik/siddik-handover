@@ -1,0 +1,12 @@
+.git
+.gitignore
+.distignore
+.editorconfig
+phpcs.xml.dist
+composer.json
+composer.lock
+node_modules
+vendor
+*.md
+.DS_Store
+Thumbs.db
